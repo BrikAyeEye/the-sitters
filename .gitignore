@@ -1,0 +1,6 @@
+.vercel
+.git
+*.py
+*.js
+feather_b64.txt
+deploy_log.txt
